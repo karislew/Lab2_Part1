@@ -28,7 +28,7 @@ void child_process(){
   srandom(pid % 42); // seeding random number
   int n = 1 + (random() % 30); // random number no more than 30
   int i;
-  for (i=0; i < 2; i++){
+  for (i=0; i < n; i++){
     int time = 1 + (random() % 10); // sleep time no more than 10 seconds
     printf("Child Pid: %d is going to sleep for %d seconds!\n", pid, time);
     sleep(time); // sleep
